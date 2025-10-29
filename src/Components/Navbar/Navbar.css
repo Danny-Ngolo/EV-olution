@@ -1,0 +1,26 @@
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 120px;
+    color: black;
+}
+.nav-logo {
+    font-size: 30px;
+    vertical-align: center;
+    display: flex;
+    align-items: center;
+}
+.nav-menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    font-size: 18px;
+    gap: 90px
+}
+.nav-contact {
+    padding: 10px 38px;
+    color: black;
+    background: #f3f3ff;
+    border-radius: 50px;
+}
