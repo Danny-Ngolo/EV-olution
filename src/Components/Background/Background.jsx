@@ -2,7 +2,7 @@ import './Background.css';
 import redCar from '../../assets/red_car.webp';
 import whiteCar from '../../assets/white_car.webp';
 import blackCar from '../../assets/black_car.webp';
-import video1 from '../../assets/avery_vien.mp4';
+import video1 from '../../assets/demo_video.mp4';
 
 function Background({ playStatus, heroCount }) {
     if (playStatus) {
